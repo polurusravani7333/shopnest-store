@@ -1,5 +1,7 @@
 # ShopNest – React E-Commerce Storefront
 
+🚀 Live Demo: https://shopnest-store-web.netlify.app/
+
 A fully responsive online store built with **React (Vite)**, **React Router**, the **Context API** and **plain CSS**.
 Product data comes from the free [Fake Store API](https://fakestoreapi.com). No Bootstrap or UI libraries are used.
 
